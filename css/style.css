@@ -2,18 +2,24 @@
 
 * {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
 body{
     font-family: 'Poller One', cursive;
     background-image: url("../Images/sky.jpg");
+    background-size: cover;
+    background-position: center;
     color: #eedb00;
     background-attachment: fixed;
-
-
-
+    padding: 0 3%;
 }
+
 header, footer{
     background-color: rgba(60,69,67,0.6);
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 header {
@@ -23,21 +29,19 @@ h1 {
     text-align: center;
     font-size: 3em;
     padding: 0.5em;
-
-
 }
+
 nav {
     position: fixed;
     top: 5px;
     left: 40px;
-
+    z-index: 10;
 }
+
 nav ul {
     list-style: none;
-    padding: 0;
-
-
 }
+
 nav ul li{
     display: inline-block;
     border: 2px solid black;
@@ -46,6 +50,121 @@ nav ul li{
     font-size: 1em;
     padding: 0.3em 0.5em;
     border-radius: 5px;
+}
 
+nav ul li:hover,
+footer .button:hover {
+    color: white;
+    background-color: rgba(204, 3, 35, 0.85);
+}
 
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 3%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+/* Основные колонки построены с помощью float. */
+.left {
+    float: left;
+    width: 32%;
+    margin-right: 4%;
+}
+
+.left img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 22px rgba(238, 219, 0, 0.55);
+}
+
+.right {
+    float: right;
+    width: 64%;
+}
+
+.right h2 {
+    margin-bottom: 18px;
+    text-align: center;
+    font-size: 2em;
+}
+
+.right img {
+    float: left;
+    width: 30%;
+    height: auto;
+    margin: 0 5% 5% 0;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(238, 219, 0, 0.45);
+}
+
+.right img:nth-of-type(3n) {
+    margin-right: 0;
+}
+
+.right::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.far-galaxy {
+    clear: both;
+    padding-top: 28px;
+    text-align: justify;
+    line-height: 1.75;
+    font-size: 1.05em;
+    color: #eedb00;
+}
+
+footer {
+    clear: both;
+    min-height: 75px;
+    padding: 18px;
+    border-radius: 0 0 16px 16px;
+    text-align: center;
+}
+
+footer .button {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgba(204, 3, 35, 0.5);
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 0;
+    }
+
+    nav {
+        position: static;
+        padding: 8px;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin-bottom: 4px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .left,
+    .right {
+        float: none;
+        width: 100%;
+        margin: 0;
+    }
+
+    .left {
+        max-width: 320px;
+        margin: 0 auto 28px;
+    }
 }

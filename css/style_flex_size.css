@@ -1,0 +1,31 @@
+.container {
+    display: flex;
+    width: 600px;
+    height: 450px;
+    background-color: lightblue;
+    margin: 0 auto;
+}
+.item {
+    width: 150px;
+    height: 150px;
+    /*flex-basis: 170px;*/
+    max-width: 160px;
+    font-size: 3em;
+    text-align: center;
+    flex-shrink: 0;
+    border: 1px solid black;
+
+}
+.red {
+    background-color: red;
+    /*flex-grow: 1;*/
+}
+.green {
+    background-color: green;
+    /*flex-grow: 2;*/
+    flex-basis: 200px;
+}
+.blue {
+    background-color: blue;
+    /*flex-grow: 3;*/
+}
